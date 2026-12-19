@@ -1,0 +1,42 @@
+# Executables and libraries
+*.exe
+*.dll
+*.msi
+*.bin
+*.asi
+
+# Archives and game files
+*.zip
+*.rar
+*.7z
+*.torrent
+*.rpf
+*.tar.gz
+
+# Credentials and sensitive configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+secrets/
+credentials/
+
+# Runtime data
+logs/
+cache/
+saves/
+game/
+downloads/
+*.log
+*.dmp
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
